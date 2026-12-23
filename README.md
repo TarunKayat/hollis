@@ -1,31 +1,63 @@
-# Hollis
+<h1 align="center">Hollis</h1>
 
-A website hosted by a man with a television for a head. Visitors wake him up, ask him questions
-and leave their details, and he watches the cursor while they do it.
+<p align="center"><b>Your website doesn’t need another chat bubble. Give it a man with a television for a head.</b></p>
 
-![Hollis, a figure in a rust roll-neck jumper with an old cream television for a head](docs/hollis.jpg)
+<p align="center">
+  <a href="LICENSE"><img alt="MIT licence" src="https://img.shields.io/badge/licence-MIT-8c2f14"></a>
+  <img alt="React Three Fiber" src="https://img.shields.io/badge/React_Three_Fiber-9-171a17">
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-strict-171a17">
+  <a href="#contributing"><img alt="Pull requests welcome" src="https://img.shields.io/badge/pull_requests-welcome-8c2f14"></a>
+</p>
 
-- **Built in code.** The character, textures, lighting and sounds are all generated. No model or image files.
-- **Physical movement.** Eyes, head and shoulders follow on separate springs, and the cables are simulated.
-- **Scripted conversation.** Keyword matching against one JSON file. No AI service, API key or server needed.
-- **Accessible.** Keyboard control, screen-reader text, reduced motion, and a drawn version without WebGL.
+<p align="center"><img src="docs/hollis.webp" width="800" alt="Hollis wakes up, greets the visitor, follows the cursor with his screen eyes, and smiles at a compliment"></p>
 
-Made with Vite, TypeScript, React Three Fiber, drei, GSAP and Zustand.
+Hollis is an open-source 3D host for websites. Visitors wake him up, ask him questions and leave
+their details. He watches the cursor, reads along as they type, smiles at compliments, and falls
+asleep if they ignore him for 25 seconds.
 
-## Run it
+**There is no 3D model in this repo.** The television, the knitted jumper, the glowing face, the
+swinging cables and every sound are generated in code when the page loads.
+
+## Try it
 
 You need a recent version of Node.js.
 
     git clone https://github.com/TarunKayat/hollis.git
     cd hollis
     npm install
-    npm run dev          # local development
-    npm run build        # type-check and build to dist/
-    npm run check:model  # validate public/hollis.glb
+    npm run dev
 
-Add `?static` to the address to preview the version for browsers without WebGL.
+Then tell him he’s brilliant, ask if he gets the football, or type something rude.
 
-## What to edit
+## What’s inside
+
+- **A character that feels heavy.** Eyes move first, then the head, then the shoulders, each on its own spring.
+- **Real cable physics.** A small rope simulation drives the leads and the coiled cord.
+- **A face drawn in a shader.** Blinks, smiles, thinking eyes, a talking mouth, scanlines and a proper tube warm-up.
+- **Moods.** Asleep, waking, greeting, listening, thinking, speaking, delighted and bored.
+- **A contact form people might enjoy.** He asks for name, need and budget one at a time, then hands over a card.
+- **No AI, no API key, no server.** The conversation is keyword matching over one JSON file you can edit.
+- **Accessible.** Keyboard control, screen-reader text, reduced motion, and a drawn Hollis for browsers without WebGL.
+
+## How it works
+
+| Part | File |
+| --- | --- |
+| Springs, blinking and poses | [`src/scene/Rig.ts`](src/scene/Rig.ts) |
+| The face shader | [`src/scene/screen.ts`](src/scene/screen.ts) |
+| Cable simulation | [`src/scene/Cable.ts`](src/scene/Cable.ts) |
+| Shoulders and roll neck | [`src/scene/bust.ts`](src/scene/bust.ts) |
+| Television | [`src/scene/standin.ts`](src/scene/standin.ts) |
+| Wool and enamel textures | [`src/scene/textures.ts`](src/scene/textures.ts) |
+| Conversation and states | [`src/store.ts`](src/store.ts) |
+| Sound | [`src/sound.ts`](src/sound.ts) |
+
+Built with Vite, TypeScript, React Three Fiber, drei, GSAP and Zustand.
+
+Other commands: `npm run build` type-checks and builds to `dist/`, and `npm run check:model` validates
+a model of your own. Add `?static` to the address to see the version without WebGL.
+
+## Make him yours
 
 | To change | Edit |
 | --- | --- |
@@ -53,6 +85,18 @@ file is missing or incomplete, the procedural one stays and the reason is logged
 - The simulated cables belong to the procedural character. Model your own if you want them on the GLB.
 - Keep it under 5 MB. Draco and Meshopt compression both work, for example:
   `npx @gltf-transform/cli optimize in.glb public/hollis.glb --compress meshopt --texture-compress webp`
+
+## Contributing
+
+Issues and pull requests are welcome. Good places to start:
+
+- a new head: a radio, a lamp, a washing machine
+- new moods or screen faces
+- dialogue in other languages
+- testing on real phones and reporting the frame rate
+
+Run `npm run build` before opening a pull request. If you put Hollis, or a relative of his, on your
+own site, open an issue with the link. He’d like to see it.
 
 ## Licence
 

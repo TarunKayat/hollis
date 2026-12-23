@@ -2,7 +2,7 @@
   "name": "hollis",
   "private": true,
   "version": "1.0.0",
-  "description": "A website hosted by a man with a television for a head.",
+  "description": "Open-source 3D character that hosts your website: a man with a TV for a head who talks back.",
   "license": "MIT",
   "repository": {
     "type": "git",
