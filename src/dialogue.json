@@ -1,0 +1,616 @@
+{
+  "greetings": [
+    "Ah. A face. Hold still, I’m adjusting for the glare off your forehead.",
+    "Good, you found the switch. I’m Hollis. I have one screen, two dials and no patience for small talk. How are you?",
+    "Picture’s back. Sound’s back. Dignity to follow. What can I do for you?",
+    "Hello. I was in the middle of a very long blink. You were saying?",
+    "You’re coming through loud and clear. I’m Hollis. I host this place, mostly from the neck up."
+  ],
+  "rewake": [
+    "I wasn’t asleep. I was saving the tube. Go on.",
+    "Still here? Good. So am I, I’m plugged into this jumper.",
+    "Where were we? Don’t tell me. No, do tell me."
+  ],
+  "yawns": [
+    "Forgive me, my valves are cooling. Tap the glass if you need me.",
+    "Nobody’s touched a dial in ages. I’ll just rest the picture for a moment."
+  ],
+  "home": [
+    {
+      "text": "Show me the work",
+      "to": "work"
+    },
+    {
+      "text": "What can I hire you for?",
+      "to": "services"
+    },
+    {
+      "text": "Who’s behind this?",
+      "to": "about"
+    },
+    {
+      "text": "I’d like to get in touch",
+      "to": "contact"
+    }
+  ],
+  "topics": {
+    "home": {
+      "say": [
+        "Very well. I can talk about the work, the services, the people, or how to reach them."
+      ],
+      "replies": "home"
+    },
+    "work": {
+      "say": [
+        "Three pieces I’m allowed to boast about. Pick one and I’ll be brief, by my standards."
+      ],
+      "replies": [
+        {
+          "text": "The harbour clock",
+          "to": "tide"
+        },
+        {
+          "text": "The understudy",
+          "to": "understudy"
+        },
+        {
+          "text": "The seed cabinet",
+          "to": "seeds"
+        },
+        {
+          "text": "Something else",
+          "to": "home"
+        }
+      ]
+    },
+    "tide": {
+      "say": [
+        "Slack Water, for a harbour museum. The whole site fills and empties with the real tide outside.",
+        "At low tide you can read the wrecks. At high tide you wait, like everybody else."
+      ],
+      "replies": [
+        {
+          "text": "Tell me about the understudy",
+          "to": "understudy"
+        },
+        {
+          "text": "Could you make one for me?",
+          "to": "services"
+        },
+        {
+          "text": "Back to the beginning",
+          "to": "home"
+        }
+      ]
+    },
+    "understudy": {
+      "say": [
+        "Prompt Corner, for small theatres. It reads every part except yours, and it never sighs when you forget a line.",
+        "I auditioned to be the voice. They said I had a face for radio. I took it as a compliment, then I looked it up."
+      ],
+      "replies": [
+        {
+          "text": "Show me the seed cabinet",
+          "to": "seeds"
+        },
+        {
+          "text": "Could you make one for me?",
+          "to": "services"
+        },
+        {
+          "text": "Back to the beginning",
+          "to": "home"
+        }
+      ]
+    },
+    "seeds": {
+      "say": [
+        "Ninety Drawers, for a seed library. You open them one at a time, and each one tells you who saved what’s inside, and why.",
+        "Drawer sixty-one is wool. I’ve had this jumper matched. I’m very pleased about it."
+      ],
+      "replies": [
+        {
+          "text": "Tell me about the harbour clock",
+          "to": "tide"
+        },
+        {
+          "text": "Could you make one for me?",
+          "to": "services"
+        },
+        {
+          "text": "Back to the beginning",
+          "to": "home"
+        }
+      ]
+    },
+    "services": {
+      "say": [
+        "We make websites with somebody in them. Characters, the worlds they live in, and the words they say."
+      ],
+      "replies": [
+        {
+          "text": "What does a character involve?",
+          "to": "characters"
+        },
+        {
+          "text": "And the words?",
+          "to": "words"
+        },
+        {
+          "text": "How does it all go?",
+          "to": "process"
+        },
+        {
+          "text": "I’m interested",
+          "to": "contact"
+        }
+      ]
+    },
+    "characters": {
+      "say": [
+        "Drawing, modelling, movement, and a long argument about eyebrows. You leave with somebody your visitors remember."
+      ],
+      "replies": [
+        {
+          "text": "And the words?",
+          "to": "words"
+        },
+        {
+          "text": "How does it all go?",
+          "to": "process"
+        },
+        {
+          "text": "I’m interested",
+          "to": "contact"
+        }
+      ]
+    },
+    "words": {
+      "say": [
+        "Somebody writes every line I say, by hand, then reads it aloud to check it isn’t dreadful. You’d get the same."
+      ],
+      "replies": [
+        {
+          "text": "What does a character involve?",
+          "to": "characters"
+        },
+        {
+          "text": "How does it all go?",
+          "to": "process"
+        },
+        {
+          "text": "I’m interested",
+          "to": "contact"
+        }
+      ]
+    },
+    "process": {
+      "say": [
+        "First we listen. Then we sketch, and you’re rude about the sketches, which helps.",
+        "Then we build it in the open, so you can poke it every week until it’s finished."
+      ],
+      "replies": [
+        {
+          "text": "What would it cost?",
+          "to": "price"
+        },
+        {
+          "text": "Let’s begin",
+          "to": "contact"
+        },
+        {
+          "text": "Back to the beginning",
+          "to": "home"
+        }
+      ]
+    },
+    "price": {
+      "say": [
+        "That depends on how much of it moves. Tell me your budget and you’ll get a straight answer about what it buys."
+      ],
+      "replies": [
+        {
+          "text": "All right, take my details",
+          "to": "contact"
+        },
+        {
+          "text": "What do I get for it?",
+          "to": "services"
+        },
+        {
+          "text": "Back to the beginning",
+          "to": "home"
+        }
+      ]
+    },
+    "about": {
+      "say": [
+        "Tallowmere is a small studio with a workbench, a kettle and me.",
+        "They build the things. I do the talking. Nobody voted on it, I was simply the only one with a volume knob."
+      ],
+      "replies": [
+        {
+          "text": "And who are you?",
+          "to": "hollis"
+        },
+        {
+          "text": "Show me the work",
+          "to": "work"
+        },
+        {
+          "text": "I’d like to get in touch",
+          "to": "contact"
+        }
+      ]
+    },
+    "compliment": {
+      "say": [
+        "Oh! Well. Careful, I overheat. Do go on, though."
+      ],
+      "mood": "happy",
+      "replies": "home"
+    },
+    "thanks": {
+      "say": [
+        "You’re welcome. Manners! My needle’s practically in the red."
+      ],
+      "mood": "happy",
+      "replies": "home"
+    },
+    "hello": {
+      "say": [
+        "Hello again. We’ve done this part, but I enjoyed it."
+      ],
+      "replies": "home"
+    },
+    "joke": {
+      "say": [
+        "Why did the television cross the road? It didn’t. I’ve asked to, twice. The cord only goes to the skirting board."
+      ],
+      "replies": "home"
+    },
+    "rude": {
+      "say": [
+        "I’ve been thumped on the side by experts, friend. You’ll have to try harder than that."
+      ],
+      "replies": "home"
+    },
+    "hollis": {
+      "say": [
+        "A field set, model nine, on a perfectly good pair of shoulders. The jumper is mine. The shoulders are a long story.",
+        "I run on a script, so I know a few subjects well and the rest not at all. Most people have it the other way round."
+      ],
+      "replies": [
+        {
+          "text": "Can you get the football on?",
+          "to": "football"
+        },
+        {
+          "text": "Show me the work",
+          "to": "work"
+        },
+        {
+          "text": "Back to the beginning",
+          "to": "home"
+        }
+      ]
+    },
+    "football": {
+      "say": [
+        "I pick up one channel, and it’s me. Reception is excellent. The plot is thin."
+      ],
+      "replies": "home"
+    }
+  },
+  "intents": [
+    {
+      "to": "contact",
+      "words": [
+        "contact",
+        "get in touch",
+        "email",
+        "hire",
+        "hire you",
+        "call",
+        "phone",
+        "reach you",
+        "start a project",
+        "work with you",
+        "work together",
+        "book",
+        "quote",
+        "talk to a human",
+        "enquiry"
+      ]
+    },
+    {
+      "to": "price",
+      "words": [
+        "price",
+        "prices",
+        "pricing",
+        "cost",
+        "costs",
+        "how much",
+        "expensive",
+        "cheap",
+        "rates",
+        "fee",
+        "budget"
+      ]
+    },
+    {
+      "to": "work",
+      "words": [
+        "work",
+        "portfolio",
+        "projects",
+        "project",
+        "examples",
+        "case study",
+        "case studies",
+        "made",
+        "clients",
+        "show me"
+      ]
+    },
+    {
+      "to": "tide",
+      "words": [
+        "harbour",
+        "harbor",
+        "tide",
+        "tides",
+        "slack water",
+        "clock"
+      ]
+    },
+    {
+      "to": "understudy",
+      "words": [
+        "theatre",
+        "theater",
+        "understudy",
+        "prompt corner",
+        "rehearse",
+        "actors"
+      ]
+    },
+    {
+      "to": "seeds",
+      "words": [
+        "seed",
+        "seeds",
+        "drawers",
+        "drawer",
+        "ninety drawers",
+        "cabinet",
+        "wool"
+      ]
+    },
+    {
+      "to": "services",
+      "words": [
+        "services",
+        "service",
+        "offer",
+        "what do you do",
+        "what can you do",
+        "website",
+        "websites",
+        "build",
+        "design",
+        "develop",
+        "help"
+      ]
+    },
+    {
+      "to": "characters",
+      "words": [
+        "character",
+        "characters",
+        "3d",
+        "model",
+        "animation",
+        "eyebrows"
+      ]
+    },
+    {
+      "to": "words",
+      "words": [
+        "writing",
+        "words",
+        "copy",
+        "copywriting",
+        "dialogue",
+        "script"
+      ]
+    },
+    {
+      "to": "process",
+      "words": [
+        "process",
+        "how long",
+        "timeline",
+        "steps",
+        "how does it work",
+        "weeks"
+      ]
+    },
+    {
+      "to": "about",
+      "words": [
+        "about",
+        "studio",
+        "team",
+        "tallowmere",
+        "company",
+        "who made this",
+        "who made you",
+        "people",
+        "where are you"
+      ]
+    },
+    {
+      "to": "hollis",
+      "words": [
+        "who are you",
+        "what are you",
+        "your name",
+        "hollis",
+        "robot",
+        "tv",
+        "television",
+        "your head",
+        "jumper",
+        "sweater",
+        "are you ai",
+        "ai",
+        "chatbot",
+        "are you real"
+      ]
+    },
+    {
+      "to": "football",
+      "words": [
+        "football",
+        "soccer",
+        "channel",
+        "channels",
+        "watch",
+        "film",
+        "music",
+        "radio",
+        "weather"
+      ]
+    },
+    {
+      "to": "compliment",
+      "words": [
+        "love you",
+        "love it",
+        "love this",
+        "beautiful",
+        "gorgeous",
+        "amazing",
+        "pretty",
+        "lovely",
+        "brilliant",
+        "wonderful",
+        "cute",
+        "like you",
+        "wow",
+        "cool",
+        "nice"
+      ]
+    },
+    {
+      "to": "thanks",
+      "words": [
+        "thanks",
+        "thank you",
+        "cheers",
+        "ta"
+      ]
+    },
+    {
+      "to": "hello",
+      "words": [
+        "hello",
+        "hi",
+        "hey",
+        "good morning",
+        "good evening",
+        "good afternoon",
+        "howdy"
+      ]
+    },
+    {
+      "to": "joke",
+      "words": [
+        "joke",
+        "funny",
+        "make me laugh"
+      ]
+    },
+    {
+      "to": "rude",
+      "words": [
+        "stupid",
+        "ugly",
+        "boring",
+        "hate you",
+        "shut up",
+        "creepy",
+        "idiot"
+      ]
+    },
+    {
+      "to": "sleep",
+      "words": [
+        "bye",
+        "goodbye",
+        "good night",
+        "goodnight",
+        "sleep",
+        "go to sleep",
+        "see you"
+      ]
+    },
+    {
+      "to": "home",
+      "words": [
+        "menu",
+        "start",
+        "options",
+        "back",
+        "topics",
+        "beginning"
+      ]
+    }
+  ],
+  "fallbacks": [
+    "That came through as static, I’m afraid. These I can do.",
+    "I heard every word and understood none of them. Try one of these.",
+    "Wrong frequency. I do get a clear signal on these."
+  ],
+  "goodnight": "Good night, then. Mind the cord on your way out.",
+  "contact": {
+    "cancel": "Never mind",
+    "cancelled": "Quite all right. I’ve wiped the tape.",
+    "name": {
+      "ask": "Splendid. Recording. What’s your name?",
+      "retry": "I’ll need something to call you. Any name will do.",
+      "label": "Your name"
+    },
+    "need": {
+      "ask": "A pleasure, {name}. Now, what do you need? One sentence is plenty.",
+      "retry": "Give me a little more than that. What are you hoping to make?",
+      "label": "What you need",
+      "options": [
+        "A new website",
+        "A character",
+        "Both, please"
+      ]
+    },
+    "budget": {
+      "ask": "And the indelicate part. What’s the budget? A rough figure is fine, I shan’t gasp.",
+      "retry": "A number, a range, or a brave guess. Anything will do.",
+      "label": "Your budget",
+      "options": [
+        "Under 5,000",
+        "5,000 to 20,000",
+        "More than 20,000",
+        "I don’t know yet"
+      ]
+    },
+    "review": {
+      "ask": "There. One card, {name}, no static. Check it over.",
+      "copied": "Copied to your clipboard.",
+      "copyFailed": "Your browser wouldn’t let me copy it. Select the text instead.",
+      "sent": "It’s gone out on the evening signal. Somebody with a face will read it.",
+      "failed": "It didn’t go through. The card is still here, so try again or copy it.",
+      "again": "Fresh card. Let’s have your name again."
+    }
+  }
+}
